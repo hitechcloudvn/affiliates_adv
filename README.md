@@ -1,10 +1,22 @@
-# affiliates_adv
+<p align="center"><img src="docs/presentation/images/banner-en.png" alt="Affiliates Advanced for HostBill: HostBill module for affiliate clients, commission plans, vouchers and commission reports"></p>
 
-Advanced affiliate helper module package for HostBill.
+# Affiliates Advanced for HostBill
+
+**English** · [Tiếng Việt](README.vi.md)
+
+An `Other` module for HostBill that gathers affiliate work on one screen. Staff find affiliate clients, set a commission plan and check what is still unpaid. Affiliates get their own dashboard with vouchers and commissions, and six API routes expose the same data to other systems.
+
+**Showcase**: [features, flow, components](docs/presentation/SHOWCASE.md) · **Overview deck**: [PowerPoint](docs/presentation/affiliates_adv-en.pptx), [PDF](docs/presentation/affiliates_adv-en.pdf)
+
+<p align="center"><img src="docs/presentation/images/features-en.png" alt="What the module offers: Affiliate list; Commission plans; Vouchers; Commission report; Client dashboard; API"></p>
+
+## How it works
+
+<p align="center"><img src="docs/presentation/images/flow-en.png" alt="Activate → Plan → Voucher → Commission"></p>
 
 ## Scope
 
-This package is prepared in `module_adv/affiliates_adv` for deployment as an `Other` module named `affiliates_adv`.
+This package deploys as a HostBill `Other` module named `affiliates_adv`.
 
 Features included:
 
@@ -371,17 +383,14 @@ Response includes:
 
 ## Notes
 
-- This package is authored in `module_adv` but runtime template/controller paths expect deployment under `includes/modules/Other/affiliates_adv`.
+- Template and controller paths expect the module under `includes/modules/Other/affiliates_adv`.
 - Accurate commission pagination is implemented by filtering and counting directly in SQL before loading detailed commission rows.
 - If your HostBill build injects controller helper properties during controller bootstrap, `public $affiliate;` is already declared for compatibility.
 
-## Development notes
+## License
 
-Reference architecture used:
+Pho Tue Non-Commercial Use License v1.0, see [LICENSE](LICENSE) and [NOTICE](NOTICE). Commercial use needs separate permission from the copyright holder.
 
-- `module_adv/locations_v2`
+## Project documents
 
-Business logic sources reused conceptually from HostBill core:
-
-- `includes/modules/Site/affiliates/models/class.affiliates_user_model.php`
-- `includes/components/affiliate/class.affiliate.php`
+[License](LICENSE) · [Notices](NOTICE) · [Security policy](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Support](SUPPORT.md)
